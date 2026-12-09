@@ -14,4 +14,4 @@ Python · R · SQL · YOLOv8 · VGG16 / CNNs · Random Forest · Swift
 
 Links
 
-🌐 Personal website · 📄 CV · ✉️ Ranalrayes@hotmail.com
+🌐[ Personal website](https://rana-alrayes.github.io/) · 📄 CV · ✉️ Ranalrayes@hotmail.com
