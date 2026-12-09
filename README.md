@@ -1,4 +1,4 @@
-## Hi, I'm Rana Alrayes 👋
+## Hi, I'm Rana Alrayes 
 
 Researcher in AI systems, machine learning and data analytics, and a prospective PhD candidate. I hold an M.Sc. in Management Information Systems & Data Analytics (First Honor, GPA 4.8/5) and a B.Sc. in Computer Science from Imam Abdulrahman Bin Faisal University, Saudi Arabia.
 
